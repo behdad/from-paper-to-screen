@@ -1,0 +1,34 @@
+from paper to screen — Behdad Esfahbod — 1 December 2026
+
+Open from-paper-to-screen.pdf to view the presentation. The PDF embeds its fonts and
+needs no network access. Edit slides.typ for content and theme.typ for style.
+
+Build with Typst:
+    make
+
+Watch for changes:
+    make watch
+
+Render individual slides to previews/:
+    make preview
+
+The bundled fonts are loaded using --font-path fonts. Building also needs
+Noto Naskh Arabic installed on the system. Normal builds use the committed
+PNG/SVG assets and do not need HarfBuzz or network access.
+
+Image sources, attribution, and conversion details are in
+sources/image-credits.txt. Additional source links are preserved in the
+#source annotations in slides.typ; they are hidden in the presentation.
+
+Optional asset regeneration:
+    python3 sources/render-snapshots.py
+    python3 sources/render-specimens.py
+These need the original research files, fonts, and local tools identified
+in those scripts and the image credits.
+
+Git tracks the Typst source, Makefile, PDF, fonts, build assets, credits,
+and asset-generation scripts. Speaker notes, working research notes,
+previews, reviews, and downloaded research files stay local.
+
+Discussion (slide 37) precedes open questions (slide 38). Eight optional slides on shaping
+and font experimentation follow as appendix A, outside both main agenda lists.

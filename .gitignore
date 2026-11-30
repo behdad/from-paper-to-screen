@@ -1,0 +1,27 @@
+*.pdf
+!/from-paper-to-screen.pdf
+/previews/
+/reviews/
+/cover.png
+/storyline*.txt
+/sources/*
+!/sources/image-credits.txt
+!/sources/render-snapshots.py
+!/sources/render-specimens.py
+/assets/*.jpg
+/assets/*.webp
+/assets/farsitex-editor.png
+/assets/rohingya-properties.png
+
+/speaking-notes.txt
+/source-notes.txt
+
+# Presentation copies of user-supplied childhood photographs.
+!/assets/childhood-seaside.jpg
+!/assets/childhood-family.jpg
+!/assets/childhood-sand.jpg
+!/assets/childhood-red-suit.jpg
+
+!/assets/heidelberg-press.jpg
+
+!/assets/programming-competitions.jpg

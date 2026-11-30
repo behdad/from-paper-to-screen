@@ -1,0 +1,729 @@
+Gutenberg Bible and Hafez closing comparison
+
+Gutenberg-bible.jpg
+https://commons.wikimedia.org/wiki/File:Gutenberg-bible.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/f/f1/Gutenberg-bible.jpg
+3547 x 4928 pixels. Original downloaded without resizing or recompression.
+Public-domain reproduction of a Gutenberg Bible page, as identified by the
+Commons file record; dated there circa 1453–1456. The slide uses c. 1455.
+The full-resolution source is assets/gutenberg-bible.jpg.
+The explanatory type-history source is Columbia University Libraries:
+https://online-exhibitions.library.columbia.edu/exhibits/show/type_to_print/gutenberg/biblia_latina
+Hand-added color is documented by the Library of Congress:
+https://www.loc.gov/exhibits/bibles/interactives/gutenberg/text.html
+
+DivanofHafez3.jpg (requested by Behdad)
+https://en.wikipedia.org/wiki/File:DivanofHafez3.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/9/92/DivanofHafez3.jpg
+1673 x 2616 pixels. Original downloaded without resizing or recompression.
+Opening page of Hafez's Divan, copied by Mirza Ali Naqi Shirazi, held at the
+Malek National Library and Museum, Tehran. The Persian description gives
+the copying date as 1317 AH (1899–1900 CE); the 2019 metadata date concerns the photograph,
+not the original manuscript. Public-domain mark on the Commons file record.
+The full-resolution source is assets/divan-of-hafez.jpg.
+
+Enlarged details of the historical pages
+These are rectangular crops of the originals above, saved as PNG without
+resizing, retouching, sharpening, or re-encoding as JPEG. Coordinates are
+(left, top, right, bottom), in native pixels from the upper-left corner:
+  gutenberg-type-detail.png: Gutenberg (385, 1316, 1620, 1940)
+  hafez-calligraphy-detail.png: Hafez (160, 1418, 1115, 1896)
+  hafez-poem-manuscript.png: Hafez (160, 1418, 1115, 2420)
+Small full-page images on the comparison slide supply context for the enlarged details.
+Regenerate them with python3 sources/render-snapshots.py.
+
+FarsiTeX examples from the 2002 paper
+https://behdad.org/doc/farsitex-paper.pdf
+Fig. 2 / PDF p. 4: mathematics image, native 2920 x 884, 600 dpi, monochrome.
+Fig. 3 / PDF p. 5: Hafez poem, native 3456 x 1808, 600 dpi, monochrome.
+Both extracted with pdfimages -png, without resampling or JPEG compression.
+Only the poem's empty outer border is trimmed, with all ink retained.
+Fig. 1 / PDF p. 4: the editor screenshot is a native 600 x 349 JPEG. Its PNG
+extraction is retained for reference, but it is no longer used in the slide.
+Regenerate all three with python3 sources/render-snapshots.py.
+
+The maintainers' portrait montage and biographies
+https://behdad.org/doc/text2024/
+https://behdad.org/doc/text2024/images/image_kix.yfxde47u0uja.webp
+CC BY-SA 4.0. Original WebP retained; PNG is a lossless format conversion for
+Typst 0.13. The author, article, and license are credited in the source notes.
+
+Variable-font specimens (rendered with HarfBuzz)
+Roboto Flex. Font metadata: Copyright 2017 The Roboto Flex Project Authors
+(https://github.com/TypeNetwork/Roboto-Flex); designer: Berlow after Robertson.
+Font license: SIL Open Font License 1.1. The nine SVGs contain the outlines
+for 'HarfBuzz' at constant size and weight 200/500/850 × width 25/100/151.
+Local source: /home/behdad/.fonts/out.ttf
+SHA256: 5e5030a26f08d2e90802fa8f8358babb6b7d60cc814f881ba2b76f5dfc05dd7a
+
+Color-font specimen (rendered with HarfBuzz)
+Noto Emoji artwork in the experimental COLRv1 build from:
+https://github.com/googlefonts/color-fonts
+https://github.com/googlefonts/noto-emoji
+Upstream Noto Emoji fonts are OFL 1.1; tools and most image resources are
+Apache 2.0, as documented in the upstream README and license files.
+Local source: /home/behdad/color-fonts/fonts/noto-glyf_colr_1.ttf
+SHA256: fc1c3b581d01fcaed3283b9a12a04f784db0a22710e1c196dfb3a52696063fdc
+The butterfly, woman-and-man couple with a heart, and rainbow (🦋👩‍❤️‍👨🌈)
+SVG is actual hb-view paint output.
+Regenerate all font specimens with python3 sources/render-specimens.py.
+
+Indic shaping specimen (rendered with HarfBuzz)
+Noto Sans Devanagari Regular, SIL Open Font License 1.1.
+https://github.com/notofonts/devanagari
+Local source: /usr/share/fonts/google-noto/NotoSansDevanagari-Regular.ttf
+SHA256: 306b53ecfb182a504dd8a7446093c316387d2fd8dc350d0792ed1753fe0996cd
+Text: U+0915 KA, U+094D VIRAMA, U+0937 SSA, U+093F VOWEL SIGN I.
+The SVG is actual hb-view output: a pre-base i-matra and a k_ssa conjunct.
+Regenerate with python3 sources/render-specimens.py (--indic-font overrides
+the local font path). Normal builds use the committed SVG.
+
+Noordzij cube, slide 46
+Gerrit Noordzij's conceptual cube, perspective drawing by Just van Rossum.
+TypeMedia credits the drawing to van Rossum for the 2021 edition of The Stroke.
+Source page: https://typemedia.org/noordzij/
+Image: https://typemedia.org/assets/img/optimized/gn_jvr_cube_2021-2100w.webp
+2100 × 2101 pixels, downloaded unchanged; losslessly converted to PNG for
+Typst 0.13. The drawing is reproduced for discussion in this lecture; no
+open license is claimed. Attribution appears beneath the image on the slide.
+Original: assets/noordzij-cube.webp; build input: assets/noordzij-cube.png.
+Conversion: PIL.Image.open(original).save(build_input), without resizing.
+Context: https://letterror.com/research/noordzij-cube/
+The earlier Roboto Flex specimens remain as unused assets.
+
+Noto fonts multilingual illustration, slide 37
+Google Fonts, from https://fonts.google.com/noto
+https://www.gstatic.com/images/icons/material/apps/fonts/1x/catalog/v5/noto/noto_internationalize_your_visual_design_light.jpg=w1200
+1200 × 680 pixels, downloaded unchanged, converted to PNG without resizing
+or retouching. Original: assets/noto-internationalize_your_visual_design.jpg
+Build input: assets/noto-internationalize_your_visual_design.png
+Earlier Noto overview artwork, retained as an unused asset.
+Replaced by the original specimen collage described below.
+Reproduced for discussion in this lecture; no open image license is claimed.
+PNG conversion: PIL.Image.open(original).save(build_input).
+The tofu symbol in the takeaway is a drawn empty rectangle, not a missing
+font glyph or a character inadvertently rendered as a box.
+
+Universal Shaping Engine diagrams
+Microsoft Typography, https://learn.microsoft.com/en-us/typography/script-development/use
+Documentation dated October 2026. Five original PNGs downloaded unchanged
+from https://learn.microsoft.com/en-us/typography/script-development/images/use/
+  use-form.png -> assets/use-cluster.png (777 × 751)
+  basic-cluster-before.png -> assets/use-basic-cluster-before.png (415 × 65)
+  basic-cluster-after.png -> assets/use-basic-cluster-after.png (413 × 64)
+  virama-cluster-before.png -> assets/use-virama-cluster-before.png (582 × 65)
+  virama-cluster-after.png -> assets/use-virama-cluster-after.png (582 × 65)
+No cropping, redrawing, sharpening, or format conversion. The slide captions
+credit Microsoft Typography. These are documentation diagrams, not actual
+font output. The four strips show glyph order at the reordering stage.
+
+Reordering illustration update
+The basic before/after strips are now recreated in slides.typ as native
+Typst boxes and text, retaining the source labels, colors, and sequence.
+The explicit-virama slide has been removed. The four original strip PNGs
+remain as reference assets; only use-cluster.png is still displayed.
+
+Arabic joining and positioning specimens (slides 20 and 21)
+Actual hb-view output from Noto Naskh Arabic Regular, OFL 1.1.
+Font project: https://github.com/notofonts/arabic
+Local font: /usr/share/fonts/google-noto/NotoNaskhArabic-Regular.ttf
+SHA256: fdfd6d10cbfe5ae14d231fe2fcdff7e6fc041d1df7e38c0cdf0943e55c6a68a8
+assets/arabic-joined.svg: كتب, normal shaping.
+assets/arabic-unjoined.svg: كتب, init=0,medi=0,fina=0,rlig=0.
+assets/arabic-marks.svg: كَتَبَ, normal shaping.
+All use the same font, size, extents, RTL direction, Arabic script/language.
+Regenerate using sources/render-specimens.py (--arabic-font overrides path).
+The mixed-direction example on slide 18 uses native Typst text and bidi.
+
+Hindi input/output color example, slide 23
+Text: हिन्दी, six Unicode characters: 0939 093F 0928 094D 0926 0940.
+Font: Noto Sans Devanagari Regular, same source and SHA256 listed above.
+Word: assets/indic-hindi.svg, hb-view --stroke= --rainbow --ink.
+The palette rotates per glyph, not by cluster: I red, HA orange, NA half-form
+gold, DA green, II blue. NA and VIRAMA inputs share the resulting half-form
+color. Each input is also rendered through hb-view with its matching color
+and --stroke=. Dotted circles are added only in isolated-mark specimens
+as display aids. Regenerate with sources/render-specimens.py.
+The original indic-kssi.svg is retained as an unused reference.
+
+Donald Knuth portraits, slide 16
+assets/knuth-1965.png: The Big T, Caltech yearbook, 1965; photographer unknown.
+https://commons.wikimedia.org/wiki/File:Donald_Knuth_1965.png
+https://upload.wikimedia.org/wikipedia/commons/b/b1/Donald_Knuth_1965.png
+Commons identifies this as public domain in the United States (published without notice).
+Original 770 × 595 PNG, no cropping or retouching.
+assets/knuth-1995.png: portrait commissioned by Stanford Engineering, circa 1995.
+https://www-cs.stanford.edu/~knuth/graphics.html
+https://www-cs.stanford.edu/~knuth/don-hires.jpg
+Photographer and license not specified by the source; reproduced for this educational lecture.
+Original 1309 × 1687 JPEG converted to PNG without resizing or retouching.
+Dates and institutional provenance appear below the portraits.
+
+Updated later portrait on slide 16
+assets/knuth-2021.png: Donald Knuth by Sunny Scott, 21 June 2021.
+Date and photographer explicitly identified on Knuth’s own graphics page:
+https://www-cs.stanford.edu/~knuth/graphics.html
+https://www-cs.stanford.edu/~knuth/don-20210621.jpg
+Original JPEG converted to PNG without resizing or retouching.
+No license specified by the source; reproduced for this educational lecture.
+Visible caption credits Sunny Scott. Replaces the circa-1995 portrait above.
+A 24 October 2025 Turing Minds Q&A recording was also checked, but its
+low-resolution webcam thumbnail was unsuitable for a large portrait:
+https://www.youtube.com/watch?v=j_0lQUIT8yY
+
+Behdad portrait timeline, slide 5
+Source: https://behdad.org/doc/portraits/2001-2026.webp
+Local original: /home/behdad/bu/doc/portraits/2001-2026.webp
+assets/behdad-portrait-timeline.png is a lossless conversion of the 4034 × 684
+WebP, without resizing, cropping, or retouching. Used at Behdad’s request.
+The strip includes its original year labels, 2001–2026.
+
+Inline emoji on the closing journey
+assets/emoji-butterfly.svg and assets/emoji-rainbow.svg are actual HarfBuzz
+paint output from the same Noto Emoji COLRv1 font as assets/color-emoji.svg.
+Regenerate with sources/render-specimens.py. Original outlines and colors
+are preserved; the SVGs allow display without a viewer’s emoji font.
+
+Focused Unicode proposal evidence for projection
+All bounds below are PDF points (x, y, width, height) from the upper-left;
+rendered at 432 dpi by sources/render-snapshots.py. Rectangular crops only,
+without sharpening, reconstruction, or alteration of the original text.
+- rohingya-primer-detail.png: hanifi-rohingya-L2-15-278.pdf, page 27,
+  (126, 140, 350, 340). Three complete passages, excluding the lower passage
+  and intervening blank area. The PDF’s original primer scan is 467 × 612 pixels.
+- rohingya-first-cell.png: same PDF, page 12, (225, 65, 50, 63).
+  The first code-chart cell, with column/row labels and code point 10D00.
+- kawi-ka-row.png: kawi-L2-20-284R.pdf, page 41, (71, 95, 413, 55).
+  KA row, labels, and six source columns. Empty “various” column excluded.
+- reiwa-date.png: reiwa-L2-19-094.pdf, page 1, (443, 141, 70, 17).
+- reiwa-name.png: same PDF, page 1, (106, 341, 196, 18).
+  Date and character-name excerpts are displayed separately; no contiguous
+  passage joining them is implied. Full earlier snapshots remain as assets.
+
+Childhood photographs supplied directly by Behdad for this presentation
+assets/childhood-seaside.jpg: two children facing the sea, photographed on a
+mounted album page; updated from a replacement attachment and placed on
+the discussion/Q slide. Replacement original: 2546 × 1888 pixels.
+assets/childhood-family.jpg: family photograph of a child held by an adult;
+placed beside the birthplace text in the 1982 milestone at Behdad’s request.
+assets/childhood-sand.jpg: photograph of Behdad drawing in the sand;
+replaces the bicycle photo beside the 1991 IBM PC milestone at his request.
+Original attachments: seaside and family 2562 × 1922 pixels; bicycle
+1442 × 1922. The replacement sand photograph is also 1442 × 1922.
+Full PNG originals are retained locally in
+sources/childhood-originals/. Photographer and capture dates unspecified.
+Presentation copies preserve the full image, with no cropping, retouching,
+or sharpening. Downsampled with Lanczos to a maximum dimension of 1920
+(seaside) or 1024 (family/sand), encoded as JPEG quality 95, subsampling 0.
+Reproducible with sources/render-snapshots.py. No source originals needed
+for a normal presentation build.
+
+assets/childhood-red-suit.jpg: solo seaside photograph supplied by Behdad,
+1440 × 1922 original PNG; placed on the “why listen to me” opener. Local
+original: sources/childhood-originals/childhood-red-suit.png. Presentation copy
+uses a 1600-pixel maximum dimension and the same quality-95 JPEG settings.
+Photographs are clipped in Typst with only their lower-left corner rounded.
+The two large photographs align with the slide surface’s top and right edges;
+the milestone photographs meet their card’s top and right edges. Cover-fit
+frames may trim a narrow edge; source originals remain unchanged.
+
+Standalone portrait corner treatment
+Knuth’s two portraits and the three maintainer portraits have all four
+corners rounded in Typst. The chronological portrait strip retains square
+corners to preserve its film-strip appearance. Scholarly document images,
+including the Sang Hyang Raga Dewata manuscript, retain their original edges. Edge-aligned photographs retain their
+selective corner treatment. Original image pixels are unchanged by clipping.
+Maintainer portraits are native 315 × 315 crops of text2024-maintainers.png:
+  Khaled Hosny: (2, 74, 317, 389)
+  Werner Lemberg: (518, 74, 833, 389)
+  Cosimo Lupo: (1062, 74, 1377, 389)
+Bounds are (left, top, right, bottom). Attribution remains State of Text
+Rendering 2024, CC BY-SA 4.0; names are now typeset beside the cropped photos.
+The red-suit opener uses Behdad’s improved replacement crop, 1442 × 1922,
+provided as a PNG and retained in sources/childhood-originals/. The previous
+version is preserved locally as childhood-red-suit-initial.png.
+
+Milestone photographs now fill their cards’ full height and the right 55%
+of each card, using cover-fit crops. The surrounding card clips its outer
+corners; the interior photo edge stays square. Original assets unchanged.
+
+assets/heidelberg-press.jpg: museum photograph of an Original Heidelberg
+printing press supplied by Behdad as a stock illustration for the print-shop
+milestone. © Clemens PFEIFFER, Vienna, 26 November 2006, Deutsches Museum, Munich.
+Attribution-only permission: reuse for any purpose with proper attribution.
+Source: https://commons.wikimedia.org/wiki/File:Heidelberg-Tiegel-Deutsches-Museum.jpg This is not
+presented as a photograph of the family’s shop. Original PNG retained locally
+at sources/photo-originals/heidelberg-press.png; presentation copy resized
+to a 1600-pixel maximum dimension, JPEG quality 95, no chroma subsampling.
+Shown as a full-card-height cover-fit crop.
+
+assets/programming-competitions.jpg: personal photograph supplied by Behdad
+for the 1997 programming-competitions milestone. Original 750 × 1000 PNG
+retained locally at sources/childhood-originals/programming-competitions.png.
+Presentation copy: JPEG quality 95, no chroma subsampling, no retouching.
+Full-card-height cover-fit crop on the right of the card.
+
+assets/tex-bibby.svg and assets/meta-bibby.svg: © Duane Bibby, TeX lion
+and Meta lioness, from Computers & Typesetting volumes B and D. Vector
+EPS originals distributed by Donald Knuth at:
+https://www-cs.stanford.edu/~knuth/graphics.html
+https://www-cs.stanford.edu/~knuth/tex.eps.gz
+https://www-cs.stanford.edu/~knuth/meta.eps.gz
+The source page offers these files for printing or inclusion in documents.
+No general open license is stated; copyright retained. EPS headers credit
+Bibby and DEK’s 1996 vector conversion. Converted without redrawing through
+Ghostscript pdfwrite (-dEPSCrop), then pdftocairo -svg. Credited visibly
+on the Don Knuth personal-itch slide; used only on that slide.
+
+The quadratic formula on “Don Knuth’s personal itch” is native Typst math
+set in New Computer Modern Math, bundled with Typst (embedded in the PDF).
+No raster image or external equation renderer is used.
+
+
+Noto living languages and historic scripts collage (Noto overview slide)
+Original vector composition: assets/noto-script-collage.svg.
+Regenerate with sources/render-noto-collage.py; glyphs are outlined using
+HarfBuzz, so normal builds require neither these extra fonts nor font fallback.
+The SVG includes seven living-language specimens and two historic-script sign
+samples. Historic signs are illustrative, not presented as translated phrases.
+
+Plains Cree specimen: ᓀᐦᐃᔭᐤ ᐊᐢᑭᕀ (Nêhiyaw-Askiy), quoted verbatim
+from The Works International Visual Arts Society's Treaty 6 land acknowledgement:
+https://www.theworks.ab.ca/landacknowledgement
+This short excerpt identifies Plains Cree territory; it is not a translation
+of the whole acknowledgement or a claim to reproduce the treaty itself.
+
+Living-language autonyms from Unicode CLDR (Unicode-3.0 license):
+Cherokee: ᏣᎳᎩ (chr.xml)
+Santali: ᱥᱟᱱᱛᱟᱲᱤ (sat.xml)
+Fula / Pular in Adlam: 𞤆𞤵𞤤𞤢𞤪 (ff_Adlm.xml)
+Tamazight: ⵜⴰⵎⴰⵣⵉⵖⵜ (zgh.xml)
+Tibetan: བོད་སྐད་ (bo.xml)
+Amharic: አማርኛ (am.xml)
+https://github.com/unicode-org/cldr/tree/main/common/main
+https://www.unicode.org/license.txt
+
+Cuneiform signs: U+1202D, U+12097, U+121A0 (AN, EN, KI).
+Egyptian hieroglyphs: U+13080, U+131A3, U+131F3, U+132F9
+(Gardiner D010, L001, N005, S034). These are labeled sign samples.
+Unicode character identities: https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt
+
+Noto fonts: SIL Open Font License 1.1.
+https://github.com/notofonts/noto-fonts
+https://github.com/notofonts/noto-fonts/blob/main/LICENSE
+Rendered from /usr/share/fonts/google-noto/; no font binaries are embedded
+in the SVG. Labels use the bundled PT Sans (see its existing font credits).
+SHA256 of the Noto font files used to generate the committed paths:
+4b51541536a7b28142a4571c16dc56e386c05f345ac9739ef8599d8ad4ed5e54  NotoSansAdlam-Regular.ttf
+6f489ba696faff1d96f8ace395c0d22fe3b82621f69bf50b337112fb47ff1f17  NotoSansCanadianAboriginal-Regular.ttf
+c052352137ae8d283840a0e2991a675d47859d8fdbae5726d373d4f0d97a8c87  NotoSansCherokee-Regular.ttf
+aad6f345a2f3150aeb51706ecf1d6f62eec299ee215cb77e76f0c33e1419bba2  NotoSansCuneiform-Regular.ttf
+38a33a230624671eebedce95bd4237f7b3b2bb1fa25688ff959bed4070a1ea95  NotoSansEgyptianHieroglyphs-Regular.ttf
+f6f7fc379db9438959a2b0527e7a2cf36ea9c84626d56ec444fff37fc24c3c10  NotoSansEthiopic-Regular.ttf
+4b1ad6ec4a30277c75fd66465b0b9ae489e19f8fdf44ef3179b6fda7f5ceb32d  NotoSansOlChiki-Regular.ttf
+8058054786bc572007193988654d1ded342bc2538c2d91c50d1a7238ea1a99cc  NotoSansTifinagh-Regular.ttf
+ee97bf3dc56e813651db734c9f35f8f1d41e7e31acf5f7d893e64ad22b292446  NotoSerifTibetan-Regular.ttf
+
+
+Persian rainbow: historical medial-yeh bug, reconstructed
+Assets: assets/persian-rainbow-broken.svg and persian-rainbow-correct.svg.
+Original HarfBuzz rendering in Noto Naskh Arabic Regular (OFL 1.1; same
+font and local source as the Arabic joining specimens above).
+Both images use the same font size and vertical metrics.
+The yeh cluster is colored #C84E4E in each rendering, including the medial
+form’s two dots. Other glyph outlines and positions are unchanged.
+The word رنگین‌کمان means “rainbow”. Normal input:
+U+0631 U+0646 U+06AF U+06CC U+0646 U+200C U+06A9 U+0645 U+0627 U+0646.
+The broken input inserts ZWJ+ZWNJ before yeh and ZWNJ+ZWJ after yeh:
+رنگ\u200d\u200cی\u200c\u200dن\u200cکمان.
+This forces isolated yeh while preserving the neighbouring joining forms.
+It reconstructs the missing medial GSUB substitution confirmed by Behdad;
+it is not a Windows screenshot or a reproduction of Microsoft's font outlines.
+Rebuild: sources/render-specimens.py, final Persian specimen loop.
+History: https://behdad.org/writing/story
+Contemporary report: Roozbeh Pournader, 24 October 1999:
+https://unicode.org/mail-arch/unicode-ml/Archives-Old/UML019/0797.html
+Correct contextual forms:
+https://www.unicode.org/L2/L2009/09146-moving-dots.pdf
+
+Playfair Display Italic, weight 400 (for the title Divan)
+Font: fonts/PlayfairDisplay-400-italic.ttf
+Source: https://github.com/google/fonts/tree/main/ofl/playfairdisplay
+Downloaded PlayfairDisplay-Italic[wght].ttf, instantiated at wght=400
+with fontTools.varLib.instancer (no outline edits).
+SIL Open Font License 1.1: fonts/PlayfairDisplay-OFL.txt.
+SHA256: 70bcf4c8f2b3162c73d93e455065ccf946fe134a6a221a5ec5ffe8e671f58009
+
+
+Adlam keyboard layout illustration
+Asset: assets/adlam-keyboard.svg, an original keycap drawing.
+Assignments and relative key widths match Microsoft's unshifted Adlam layout
+(KLID 00140C00); this is a layout illustration, not a physical product photograph.
+https://learn.microsoft.com/en-us/globalization/keyboards/kbdadlm
+https://learn.microsoft.com/en-us/globalization/keyboards/kbdadlm.html
+Key legends: Noto Sans Adlam and Noto Sans Regular (OFL 1.1), plus bundled PT Sans.
+Source fonts: /usr/share/fonts/google-noto/NotoSansAdlam-Regular.ttf and
+NotoSans-Regular.ttf; all legends are outlined in the committed SVG.
+Regenerate: sources/render-adlam-keyboard.py.
+
+Full-color Tux / Linux mascot
+Asset: assets/logo-linux.svg (replaces the Simple Icons monochrome version).
+Unmodified SVG downloaded from:
+https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg
+Description and license: https://commons.wikimedia.org/wiki/File:Tux.svg
+Original artwork: Larry Ewing, created using The GIMP.
+Vector artwork credited to Simon Budig and Garrett LeSage.
+Attribution: Larry Ewing (lewing@isc.tamu.edu) and The GIMP.
+Permission allows use and redistribution with attribution; the required
+Simon Budig README/copyright notice is included as sources/tux-README.txt:
+https://www.home.unix-ag.org/simon/penguin/README
+
+
+Original brand artwork on the HarfBuzz users slide
+Replaces all Simple Icons approximations. Colors and paths are retained from distributed brand artwork; display sizes
+change. Adobe uses only the original A-symbol group, with the wordmark group
+removed and its viewBox tightened (no changes to the symbol outlines).
+Wordmarks are displayed on their own to avoid repeating the product name.
+These are trademarks of their respective owners, used to identify users of
+HarfBuzz; no endorsement is implied.
+
+Chrome / ChromeOS: Google, original full-color Chrome logo, unchanged.
+Asset: assets/logo-googlechrome.svg
+https://www.google.com/chrome/static/images/chrome-logo.svg
+
+Canva: original circular gradient C favicon, unchanged artwork.
+Asset: assets/logo-canva.png
+https://static.canva.com/static/images/favicon-1.ico
+PNG transcoded without resizing from the original 32×32 ICO with Pillow.
+The lettermark and circular gradient are supplied by Canva, not redrawn.
+
+Other original SVG artwork, downloaded from Wikimedia Commons:
+
+Asset: assets/logo-firefox.svg
+https://commons.wikimedia.org/wiki/File:Firefox_logo%2C_2019.svg
+https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg
+Mozilla Corporation. MPL 2.0: https://www.mozilla.org/en-US/MPL/2.0/
+Source: https://phabricator.services.mozilla.com/D41016
+
+Asset: assets/logo-microsoftedge.svg
+https://commons.wikimedia.org/wiki/File:Microsoft_Edge_logo_%282019%29.svg
+https://upload.wikimedia.org/wikipedia/commons/9/98/Microsoft_Edge_logo_%282019%29.svg
+
+Asset: assets/logo-opera.svg
+https://commons.wikimedia.org/wiki/File:Opera_2015_icon.svg
+https://upload.wikimedia.org/wikipedia/commons/4/49/Opera_2015_icon.svg
+
+Asset: assets/logo-android.svg
+https://commons.wikimedia.org/wiki/File:Android_robot.svg
+https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg
+Android robot: Google Inc., designed by Irina Blok. CC BY 3.0.
+https://creativecommons.org/licenses/by/3.0/
+Source: http://developer.android.com/distribute/googleplay/promote/brand.html
+Unmodified artwork.
+
+Asset: assets/logo-libreoffice.svg
+https://commons.wikimedia.org/wiki/File:LibreOffice_7.5_Main_Icon.svg
+Galdam Jitsu (Geeko), LibreOffice / The Document Foundation. MPL 2.0.
+Source: https://cgit.freedesktop.org/libreoffice/core/tree/sysui/desktop/icons/hicolor/scalable/apps/main.svg?h=libreoffice-7.5.0.1
+
+Asset: assets/logo-adobe.svg
+https://commons.wikimedia.org/wiki/File:Adobe_Corporate_logo.svg
+https://upload.wikimedia.org/wikipedia/commons/6/6e/Adobe_Corporate_logo.svg
+
+Asset: assets/logo-figma.svg
+https://commons.wikimedia.org/wiki/File:Figma-logo.svg
+https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg
+Figma. Public-domain simple geometric logo (PD-textlogo).
+
+Asset: assets/logo-kindle.svg
+https://commons.wikimedia.org/wiki/File:Amazon_Kindle_logo.svg
+https://upload.wikimedia.org/wikipedia/commons/2/20/Amazon_Kindle_logo.svg
+
+Asset: assets/logo-playstation.svg
+https://commons.wikimedia.org/wiki/File:PlayStation_logo.svg
+https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_logo.svg
+Calligraphy workshop, chapter 02 / from paper to Unicode
+User-supplied personal photograph, supplied 30 November 2026.
+Original retained unchanged: assets/calligraphy-workshop-original.png.
+Slide asset: assets/calligraphy-workshop-no-onlookers.png.
+Edited with the built-in image_gen tool at the user's request to remove
+peripheral onlookers. The result is an edited photograph, not an unaltered
+documentary image. No claim is made about the artists' identities, event,
+date of capture, or photographer beyond the user's supplied context.
+
+Final image-edit prompt:
+Use case: precise-object-edit. Edit target: the attached candid workshop photograph. Primary request: remove all peripheral onlookers, leaving ONLY the two active calligraphers: the man in the blue shirt standing left of center with a pen/brush, and the black-clad person bent over the paper right of center. Remove the two spectators at the far left edge, the seated bald spectator at the far right, the phone-holding spectator/arms in the right foreground, and the partial standing spectator/arm at the upper far right. Seamlessly reconstruct the plain studio wall and continuous white paper/floor where those spectators were. Preserve the two active artists exactly: their identities, poses, clothing, hands, tools, proportions, and locations. Preserve all existing calligraphy marks, paper seams, folds, ink textures and splashes, room perspective, lighting, and camera framing. Do not redraw or invent new calligraphy. Retain the natural candid photographic quality and original colors. No other changes, no text added, no watermark. Output an opaque photograph with the same landscape composition and aspect ratio as the reference.
+
+Calligraphic letterform study, chapter 03 / from Unicode to glyphs
+User-supplied personal photograph, supplied 30 November 2026.
+Asset: assets/calligraphy-letterform-detail.png, retained unchanged.
+Displayed as a letter-centered crop matching chapter 02’s 6.7:6.4 aspect
+ratio (6.28125 × 6 inches), retaining the full photograph height and
+cropping the excess width. The original is unchanged;
+the slide uses a levels/tint derivative, described below.
+Chapters 02 and 03 use the chapter 01 top/right flush placement, with only
+the top-right and bottom-left image corners rounded.
+
+
+Chapter 03 paper white-point and tint adjustment
+Slide asset: assets/calligraphy-letterform-detail-warm.png.
+Original retained: assets/calligraphy-letterform-detail.png.
+At the user's request, a deterministic levels adjustment lifts the paper
+towards a subtly pink paper white (#FFF9F8) and deepens the ink. No strokes or image geometry changed.
+ImageMagick command used to generate the derivative:
+magick assets/calligraphy-letterform-detail.png -colorspace Gray -level '15%,75%' -colorspace sRGB +level-colors '#161616','#fff9f8' assets/calligraphy-letterform-detail-warm.png
+
+Chapter 04 motorbike photograph
+Asset: assets/motorbike-road.png.
+User-supplied personal photograph, supplied 30 November 2026.
+Original retained unchanged. The slide retains roughly the right 79 percent,
+widened from the initial two-thirds crop to match chapter 02’s frame,
+retaining the road, tree, rear-view mirror, and red helmet. Displayed flush top/right,
+with only the top-right and bottom-left corners rounded.
+
+Backmatter divider: magnifying-glass portrait
+Asset: assets/magnifying-glass-portrait.png.
+User-supplied personal photograph, supplied 30 November 2026.
+Original retained unchanged. The slide displays a tight 450 × 450 pixel
+region starting at approximately (265, 320), centered on the magnifying-glass
+ring and eye. Same top/right flush placement and diagonal rounded corners
+as the chapter photographs.
+
+Agenda: snowy bridge photograph
+Asset: assets/snowy-bridge.png.
+User-supplied personal photograph. Original retained unchanged.
+Displayed as a full-height upright slice from the right side, widened to
+5.8 × 6.4 inches, retaining
+both the bridge arch at the top and the footprints below. Top/right flush
+placement, with the top-right and bottom-left corners rounded.
+
+Agenda silver-toned derivative: assets/snowy-bridge-silver.png.
+Edited using the built-in image generation tool; original retained above.
+Prompt: Use case: lighting-weather. Edit target: the supplied snowy bridge
+photograph. Apply only a restrained photographic colour grade: a little more
+luminous silver, neutral silver-grey snow and sky, reduced blue cast,
+slightly lifted midtones and clean pale highlights, while retaining natural
+contrast and visible footprints. Keep the exact full original composition
+and aspect ratio, bridge structure, arch, cables, railings, buildings, trees,
+snow texture and every footprint unchanged. No new objects, no reconstruction,
+no crop, no text, no stylization, no metallic surface effect. This is a subtle
+silver-toned photo correction for a presentation.
+
+Who uses HarfBuzz: dependency comic adaptation
+Asset: assets/harfbuzz-dependency.png.
+User-supplied adaptation of Randall Munroe’s xkcd 2347, “Dependency”:
+https://xkcd.com/2347/
+Original comic licensed CC BY-NC 2.5:
+https://creativecommons.org/licenses/by-nc/2.5/
+Adaptation changes the heading to modern i18n/l10n infrastructure and labels
+its small support HarfBuzz. Displayed unchanged, with a visible clickable
+“Based on xkcd 2347 · Randall Munroe” credit.
+
+The typewriter model: Remington Rand photograph
+Asset: assets/remington-typewriter.png.
+User-supplied personal photograph, original retained unchanged.
+Uses the replacement photograph supplied by Behdad.
+Displayed on the right in a 5.6 × 4.85 inch frame, with a crop of
+approximately x=260, y=142, width=1990, height=1724 pixels,
+retaining the typewriter and carriage lever, with extra tabletop above and below,
+while trimming excess wall and tabletop.
+
+Typewriter saturation adjustment
+Slide asset: assets/remington-typewriter-muted.png.
+Original: assets/remington-typewriter.png, unchanged.
+At Behdad’s request, reduce saturation by one quarter, retaining brightness,
+hue, detail, and composition. Deterministic ImageMagick adjustment:
+magick assets/remington-typewriter.png -modulate 100,75,100 assets/remington-typewriter-muted.png
+
+Handwritten until 1981: Daily Jang comparison
+1947 asset: assets/jang-1947.jpg.
+Daily Jang, 14 October 1947; credited as “daily jang” on Wikimedia Commons.
+Source: https://commons.wikimedia.org/wiki/File:First_jang.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/6/64/First_jang.jpg
+Commons lists CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Upper-page crop only; original scan retained unchanged. The crop remains
+under CC BY-SA 4.0. Visible credit and source/license links on the slide.
+
+2026 asset: assets/jang-2026.png.
+Daily Jang, Karachi, 30 November 2026. Newspaper website screenshot supplied
+by Behdad; original retained unchanged. Upper-page crop for comparison.
+Source: https://e.jang.com.pk/
+Copyright Daily Jang; reproduced as an attributed newspaper excerpt for
+educational discussion of Urdu typography. No open licence claimed.
+The 2026 slide crop omits approximately the top 51 pixels (the Kanas strip),
+shifting the displayed region down while preserving the image scale.
+
+1947 Jang projection derivative: assets/jang-1947-contrast.png.
+Contrast-enhanced using the built-in image generation tool. Original scan
+retained at assets/jang-1947.jpg. Derivative under CC BY-SA 4.0.
+Prompt: Edit target: supplied historical Daily Jang newspaper scan. Apply a
+modest contrast/levels adjustment ONLY so the faded ink becomes darker and
+more visible on a projector, while the aged cream paper stays pale and
+natural. This is an archival text scan, so retain every original Urdu letter,
+word, line, border, shape, blur and layout EXACTLY. Do not transcribe,
+re-render, sharpen into invented detail, reconstruct, restore missing text,
+add or remove marks, crop, or change composition. Preserve the original
+aspect ratio and full page. Only adjust tonal contrast and brightness
+moderately; retain the old paper character.
+
+Persian cover title: Lalezar
+Font: fonts/Lalezar-Regular.ttf (regular, weight 400; no synthetic bold).
+Copyright 2015 The Lalezar Project Authors:
+https://github.com/BornaIz/Lalezar
+Distributed through Google Fonts:
+https://fonts.google.com/specimen/Lalezar
+https://github.com/google/fonts/tree/main/ofl/lalezar
+SIL Open Font License 1.1; bundled at fonts/Lalezar-OFL.txt.
+
+Universal Shaping Engine: three actual shaped words
+Assets: assets/use-hanifi-rohingya.svg, assets/use-kawi.svg,
+assets/use-javanese.svg. Outlined font output, rendered by HarfBuzz 15.2.0;
+no raster image generation. Reproduction script: sources/render-use-specimens.py.
+Each specimen was checked for missing glyphs and a “start reordering USE”
+trace from HarfBuzz. Routing source:
+https://github.com/harfbuzz/harfbuzz/blob/main/src/hb-ot-shaper.hh
+
+Hanifi Rohingya: 𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝 (Rohingya).
+Community source: https://rohingyahub.org/
+Noto Sans Hanifi Rohingya Regular, SIL OFL 1.1.
+https://github.com/notofonts/hanifi-rohingya
+Font SHA256 ce453eaf8807a9a410cdc2ebeb7ae009e90b9e611342ac239aa59b794bdcefdb
+
+Kawi: 𑼆𑼥𑽂𑼣𑽂𑼬𑼦𑼸𑼬 (indrapura), including the stacked N-D-R conjunct.
+Attested in the Air Tabar B inscription; Unicode proposal L2/20-284R,
+section 5.2.3 (printed p. 7) and figure 17 (printed p. 24 / PDF p. 25):
+https://www.unicode.org/L2/L2020/20284r-kawi.pdf
+Encoding/implementation: https://www.unicode.org/notes/tn48/UTN48-Implementing-Kawi-1.pdf
+Noto Sans Kawi variable font, weight 400, SIL OFL 1.1.
+https://github.com/google/fonts/tree/main/ofl/notosanskawi
+Download NotoSansKawi[wght].ttf from that directory and pass --kawi-font
+when regenerating. Normal make uses the committed outlined SVG only.
+Font SHA256 8261be9862d01826ad75af8596129eff72ab4ce098d72b42a4549e4a6292c518
+
+Javanese: ꦏꦿꦠꦺꦴꦤ꧀ (kraton, palace), including below-base RA
+and the split O vowel sign (taling tarung). Spelling attested in Kraton
+municipal documents, including the September 2024 SOP, PDF p. 37:
+https://kratonkec.jogjakota.go.id/assets/instansi/kratonkec/files/sop-kemantren-kraton-2024-18477.pdf
+Orthography reference: https://www.w3.org/International/sealreq/javanese/
+Noto Sans Javanese Regular, SIL OFL 1.1.
+https://github.com/notofonts/javanese
+Font SHA256 81fdea70d379989bafea65eae5a6a96144991b437415744716a49a56f09f747a
+
+Script-specific shaping models: twelve native script-name tiles
+Text supplied by Behdad: देवनागरी, বাংলা, ਗੁਰਮੁਖੀ, ગુજરાતી, ଓଡ଼ିଆ,
+தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം, සිංහල, ខ្មែរ, မြန်မာ.
+All twelve use their respective bundled Noto Sans Regular faces at 17.5 pt,
+without synthetic emboldening or per-script scaling. The Odia font’s family
+name is still “Noto Sans Oriya”.
+Fonts: fonts/NotoSans{Devanagari,Bengali,Gurmukhi,Gujarati,Oriya,Tamil,Telugu,
+Kannada,Malayalam,Sinhala,Khmer,Myanmar}-Regular.ttf, from the system google-noto package.
+Each is distributed under SIL OFL 1.1; individual copyright and licence
+notices bundled as fonts/NotoSans<Script>-OFL.txt, from the corresponding
+https://github.com/google/fonts/tree/main/ofl/notosans<script> directory.
+Sinhala’s earlier standalone shaping model and later move to USE:
+https://learn.microsoft.com/en-us/typography/script-development/sinhala
+
+From siloed to unified text shaping: One Ring
+Asset: assets/one-ring.png, supplied by Behdad, retained unchanged.
+“One Ring Blender Render.png”, Peter J. Yost, 1 January 2021.
+Source: https://commons.wikimedia.org/wiki/File:One_Ring_Blender_Render.png
+Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+The PNG already contains an alpha channel; no background removal or image
+generation was needed. Displayed at the same height as the twelve-tile grid,
+without an additional tile, directly against the card’s pale pink background.
+Visible linked credit on slide.
+
+Distribution before/after: Adlam Pular
+Phrase: 𞤀𞤣𞤤𞤢𞤥 𞤆𞤵𞤤𞤢𞤪 (Adlam Pular), supplied by Behdad and
+checked against https://en.wikipedia.org/wiki/Adlam_script (infobox).
+Left specimen: ten native drawn empty boxes, grouped five + five,
+using the same proportions and stroke as the Noto slide’s tofu.
+Right specimen: native text in Noto Sans Adlam Regular at 40 pt.
+Font bundled at fonts/NotoSansAdlam-Regular.ttf, from system google-noto.
+SIL OFL 1.1; copyright and licence bundled at fonts/NotoSansAdlam-OFL.txt.
+https://github.com/google/fonts/tree/main/ofl/notosansadlam
+No external image or raster generation used.
+
+Questions slide QR code and HarfBuzz logo
+Assets: assets/slides-qr.svg and assets/logo-harfbuzz.svg.
+URL: https://behdad.org/doc/from-paper-to-screen
+Generated as vector modules using Segno, version 5, highest error correction H.
+Dark grey (#333333) modules on white, four-module quiet zone. The central
+HarfBuzz logo occupies 20% of the code width, with an additional one-module
+white margin on each side. Decode verified with zbarimg, both on the asset
+and the rendered presentation slide. Script: sources/render-slides-qr.py.
+Official logo copied unchanged from the HarfBuzz project's docs/HarfBuzz.svg:
+https://github.com/harfbuzz/harfbuzz/blob/main/docs/HarfBuzz.svg
+Also published by the project at:
+https://github.com/harfbuzz/harfbuzz.github.io/blob/main/HarfBuzz.svg
+
+Compare / inspect / refine: native flow boxes, existing red arrows, and
+assets/shaping-return-arrow.svg (original vector return arrow for this deck).
+
+Usability recap thumbnails
+Reuses the existing primer, Hanifi Rohingya chart, coloured Nastaliq, and
+Adlam keyboard assets credited above. assets/noto-cree-tile.svg extracts only
+the outlined syllabics from the upper-left Plains Cree tile in
+assets/noto-script-collage.svg; the tile background and small caption are
+omitted, with the Treaty 6 source unchanged. assets/nastaliq-recap.svg
+tightens the existing coloured Nastaliq specimen’s viewport, without
+changing its outlines, colour, or shaping.
+
+Selective PDF size reduction
+The presentation now uses tracked *-display.jpg derivatives for nine ordinary
+photos and the One Ring. Original PNG masters are retained unchanged.
+Regeneration: make optimize-photos (requires Python and ImageMagick).
+A normal make still needs only Typst and the tracked display assets.
+Settings and explicit per-image size limits are in sources/optimize-photos.py:
+JPEG quality 93–97, 4:4:4 sampling, no enlargement, and modest downsampling
+only for ordinary photographs. All text, outlined script specimens, diagrams,
+tofu, and the QR remain native vectors; no whole-PDF Ghostscript rewrite is
+used. The two Jang pages, Kawi manuscript and KA specimen row, and Gutenberg/Hafez
+page thumbnails and detail crops use
+full-resolution JPEG derivatives at quality 97 with 4:4:4 sampling. Their PNG
+masters remain unchanged, and source credits and licences are unchanged.
+Reiwa crops retain their original lossless pixels.
+
+The ring display JPEG retains all 1945 × 1824 pixels, quality 97. Its alpha
+is flattened onto a pale pink background matched to the rendered card;
+the original transparent PNG remains available. Its source and CC BY-SA 4.0
+licence are unchanged. Ordinary photo derivatives carry their masters’
+existing source credits above.
+
+Knuth tool headings
+assets/tex-logo.svg and assets/metafont-logo.svg are outlined vectors
+rendered locally by sources/render-knuth-logos.py using pdfLaTeX and
+pdftocairo. TeX uses the standard LaTeX \TeX macro in cmr10 at 24 pt;
+METAFONT uses Knuth’s logo10 at 24 pt, its original dedicated logo face.
+Both are regular weight, coloured to match the deck’s red headings,
+displayed at 120% scale with a shared baseline and canvas.
+Fonts: Donald E. Knuth; METAFONT Type 1 outlines by Taco Hoekwater.
+https://ctan.org/pkg/mflogo-font (Knuth licence)
+https://ctan.org/pkg/cm (Knuth licence)
+The tracked SVGs contain paths, so rebuilding the deck needs only Typst.
+
+Further thumbnail optimisation
+The Khaled Hosny, Werner Lemberg, and Cosimo Lupo portraits use full-resolution
+quality-95, 4:4:4 JPEG derivatives with their original credits unchanged.
+The recap's Rohingya primer and chart use separate PNG thumbnails sized for
+300 ppi at their displayed size; full-size slide assets remain unchanged.
+Gutenberg and Hafez page thumbnails are limited to 150 pixels high (over
+300 ppi at 0.45 inch), quality 97. Detail crops retain full resolution.
+Regeneration: make optimize-photos. All PNG masters remain unchanged.
+
+Lossless PNG optimisation
+The remaining nine PNG assets referenced by the slides are losslessly
+optimised with OptiPNG (-o4), including exact grayscale/palette reductions
+where possible. Dimensions, transparency, and pixel colours are preserved.
+Regeneration: make optimize-pngs (requires Python and OptiPNG), after any
+photo/thumbnail regeneration. Normal builds still require only Typst.
+
+Display-size timeline photos and cube
+The four timeline photos (Heidelberg press, childhood family, childhood sand,
+and programming competition) use separate quality-95, 4:4:4 JPEG derivatives,
+limited to 800 pixels per side, or 540 for the smaller competition photo.
+Regeneration: sources/optimize-photos.py (or make optimize-photos).
+The Noordzij cube uses a separate 1200-pixel PNG derivative, about 393 ppi
+at its displayed height; transparency is preserved. Regenerate with
+make optimize-pngs (now also requires ImageMagick).
+Original full-resolution assets and all source credits remain unchanged.
